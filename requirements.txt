@@ -1,0 +1,8 @@
+langchain
+langgraph
+langchain-anthropic
+langchain-community
+google-cloud-bigquery
+streamlit
+pandas
+python-dotenv
